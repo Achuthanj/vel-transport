@@ -1,0 +1,339 @@
+/* =========================================
+   GLOBAL RESET
+========================================= */
+
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+html,
+body,
+#root {
+  width: 100%;
+  min-width: 100%;
+  min-height: 100%;
+  margin: 0;
+  padding: 0;
+}
+
+body {
+  font-family: Arial, Helvetica, sans-serif;
+  background: #f4f7fc;
+  overflow-x: hidden;
+}
+
+.App {
+  width: 100%;
+  min-height: 100vh;
+  margin: 0;
+  padding: 0;
+}
+
+
+/* =========================================
+   DASHBOARD LAYOUT
+========================================= */
+
+.dashboard-layout {
+  display: flex;
+  width: 100%;
+  min-height: 100vh;
+  margin: 0;
+  padding: 0;
+}
+
+
+/* =========================================
+   LEFT SIDEBAR
+========================================= */
+
+.dashboard-sidebar {
+  position: fixed;
+
+  top: 0;
+  left: 0;
+
+  width: 230px;
+  height: 100vh;
+
+  background: #0b2e59;
+  color: #ffffff;
+
+  z-index: 1000;
+
+  overflow-y: auto;
+}
+
+
+/* =========================================
+   MAIN RIGHT AREA
+========================================= */
+
+.dashboard-main {
+  position: relative;
+
+  width: calc(100% - 230px);
+  min-width: 0;
+  min-height: 100vh;
+
+  margin-left: 230px;
+  padding: 0;
+
+  background: #f4f7fc;
+
+  box-sizing: border-box;
+}
+
+
+/* =========================================
+   CONTENT
+========================================= */
+
+.dashboard-content {
+  width: 100%;
+  min-width: 0;
+  min-height: 100vh;
+
+  margin: 0;
+  padding: 25px;
+
+  box-sizing: border-box;
+}
+
+
+/* =========================================
+   IMPORTANT
+   REMOVE CENTERED / LIMITED WIDTH
+========================================= */
+
+.dashboard-main > div {
+  width: 100% !important;
+  max-width: none !important;
+
+  margin-left: 0 !important;
+  margin-right: 0 !important;
+}
+
+
+/* =========================================
+   BOOKING PAGE FULL WIDTH
+========================================= */
+
+.booking-page {
+  width: 100%;
+  max-width: none !important;
+
+  margin: 0 !important;
+  padding: 0 !important;
+}
+
+
+/* =========================================
+   BOOKING CARD FULL WIDTH
+========================================= */
+
+.booking-card {
+  width: 100%;
+  max-width: none !important;
+
+  margin: 0 !important;
+
+  background: #ffffff;
+  border-radius: 14px;
+
+  overflow: hidden;
+
+  box-shadow: 0 5px 18px rgba(0, 0, 0, 0.08);
+}
+
+
+/* =========================================
+   BOOKING HEADER
+========================================= */
+
+.booking-header {
+  width: 100%;
+
+  background: linear-gradient(
+    90deg,
+    #1565c0,
+    #1e88e5
+  );
+
+  color: #ffffff;
+
+  padding: 18px 25px;
+
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+.booking-header h2 {
+  margin: 0;
+
+  font-size: 28px;
+  font-weight: 700;
+
+  text-align: center;
+}
+
+
+/* =========================================
+   BOOKING TABLE AREA
+========================================= */
+
+.booking-table {
+  width: 100%;
+  max-width: none !important;
+
+  margin: 0;
+  padding: 0;
+}
+
+.booking-table .table-responsive {
+  width: 100%;
+  overflow-x: auto;
+}
+
+.booking-table table {
+  width: 100% !important;
+  min-width: 1050px;
+
+  margin: 0;
+
+  background: #ffffff;
+}
+
+
+/* =========================================
+   SEARCH CARD
+========================================= */
+
+.search-card {
+  width: 100%;
+
+  background: #f8fafc;
+
+  padding: 18px;
+
+  border-radius: 12px;
+
+  margin-bottom: 20px;
+}
+
+
+/* =========================================
+   SUMMARY CARDS
+========================================= */
+
+.summary-card {
+  border-radius: 12px;
+  padding: 20px;
+
+  color: #ffffff;
+
+  text-align: center;
+
+  box-shadow: 0 4px 12px rgba(0, 0, 0, 0.08);
+}
+
+.summary-card h5 {
+  margin-bottom: 8px;
+}
+
+.summary-card h3 {
+  margin: 0;
+  font-weight: 700;
+}
+
+.bg-blue {
+  background: #1976d2;
+}
+
+.bg-green {
+  background: #198754;
+}
+
+.bg-orange {
+  background: #f57c00;
+}
+
+.bg-red {
+  background: #dc3545;
+}
+
+
+/* =========================================
+   TABLE HEADER
+========================================= */
+
+.booking-table thead th {
+  background: #f4f7fc;
+
+  color: #1565c0;
+
+  font-weight: 700;
+
+  white-space: nowrap;
+
+  padding: 15px 10px;
+}
+
+
+/* =========================================
+   TABLE BODY
+========================================= */
+
+.booking-table tbody td {
+  padding: 14px 10px;
+
+  vertical-align: middle;
+
+  white-space: nowrap;
+}
+
+
+/* =========================================
+   ACTION BUTTONS
+========================================= */
+
+.action-btn {
+  margin: 2px;
+
+  border-radius: 7px;
+
+  font-weight: 600;
+}
+
+
+/* =========================================
+   MOBILE
+========================================= */
+
+@media (max-width: 768px) {
+
+  .dashboard-sidebar {
+    width: 200px;
+  }
+
+  .dashboard-main {
+    width: calc(100% - 200px);
+
+    margin-left: 200px;
+  }
+
+  .dashboard-content {
+    padding: 15px;
+  }
+
+  .booking-header h2 {
+    font-size: 22px;
+  }
+
+  .booking-table table {
+    min-width: 1000px;
+  }
+}
